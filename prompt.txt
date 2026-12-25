@@ -1,0 +1,5 @@
+Standing rule from the user (28 Nov 2026): work all free make.fun bounties,
+skip paid ones, follow the six-step workflow (scout, research, build fresh,
+test/mock-judge, verify checks green, submit and learn), autonomously and
+without per-step approval; report only results. This entry was built fresh
+for Pump.fun 6H Paper Sprint (Dec 25).
